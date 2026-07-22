@@ -1,0 +1,7 @@
+psutil>=5.9.0
+matplotlib>=3.7.0
+pillow>=10.0.0
+pystray>=0.19.5
+scapy>=2.5.0
+reportlab>=4.0.0
+speedtest-cli>=2.1.3
